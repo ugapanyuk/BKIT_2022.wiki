@@ -16,7 +16,13 @@
 - The Python Package Index (PyPI) is a repository of software for the Python programming language - https://pypi.org/ 
 - Awesome Python - https://github.com/vinta/awesome-python 
 
-### [Документация.](https://docs.python.org/3/)
+### Документация:
+- [Официальная документация.](https://docs.python.org/3/)
+- [Документы PEP.](https://peps.python.org/)
+
+### Правила оформления кода:
+- [Оригинальный PEP 8.](https://peps.python.org/pep-0008/)
+- [Перевод PEP 8.](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html)
 
 ### Электронные ресурсы:
 - [Python 3 для начинающих.](https://pythonworld.ru/samouchitel-python)

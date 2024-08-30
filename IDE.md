@@ -6,7 +6,6 @@
 1. [PyCharm](https://www.jetbrains.com/ru-ru/pycharm/)
 1. [Visual Studio Code](https://code.visualstudio.com/)
     - [Работа с Python в Visual Studio Code](https://code.visualstudio.com/docs/languages/python)
-1. [Список IDE для Питона (несколько устаревший)](https://tproger.ru/translations/python-ide)
 
 ### Облачные редакторы кода:
 1. [repl.it](https://repl.it/)
